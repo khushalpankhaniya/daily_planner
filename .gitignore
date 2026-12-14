@@ -1,0 +1,27 @@
+# Gradle & build artifacts
+.gradle/
+**/build/
+
+# Local SDK, secrets & environment files
+local.properties
+.env
+.env.*
+
+# Android Studio / IntelliJ IDE files
+.idea/
+*.iml
+/captures
+.externalNativeBuild/
+.cxx/
+
+# Signing keystores & credentials
+*.jks
+*.keystore
+*.p12
+*.pfx
+signing.properties
+keystore.properties
+key.properties
+
+# OS files
+.DS_Store

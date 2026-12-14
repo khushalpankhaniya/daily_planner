@@ -1,0 +1,292 @@
+{
+  "id": "tpl_journal_01",
+  "name": "Daily Journal Planner",
+  "category": "journal",
+  "description": "Goals, meals, water, mood, appointments and notes",
+  "version": 4,
+  "canvas": {
+    "width": 924,
+    "height": 1308,
+    "background_type": "image",
+    "background": "https://wjgnhlwvlzhsdquvomga.supabase.co/storage/v1/object/public/templates/journal_01/bg.webp",
+    "thumbnail": "https://wjgnhlwvlzhsdquvomga.supabase.co/storage/v1/object/public/templates/journal_01/thumb.webp"
+  },
+  "elements": [
+    {
+      "id": "date",
+      "type": "date",
+      "x": 640,
+      "y": 76,
+      "w": 205,
+      "h": 28,
+      "format": "dd/MM/yyyy",
+      "default": "today",
+      "font": "Poppins",
+      "size": 13,
+      "color": "#222222",
+      "parts": [
+        {
+          "x": 643,
+          "w": 42,
+          "format": "dd"
+        },
+        {
+          "x": 696,
+          "w": 45,
+          "format": "MM"
+        },
+        {
+          "x": 756,
+          "w": 85,
+          "format": "yyyy"
+        }
+      ]
+    },
+    {
+      "id": "day",
+      "type": "picker",
+      "x": 650,
+      "y": 130,
+      "w": 165,
+      "h": 78,
+      "options": [
+        "M",
+        "T",
+        "W",
+        "T",
+        "F",
+        "S",
+        "S"
+      ],
+      "multi": false
+    },
+    {
+      "id": "mood",
+      "type": "picker",
+      "x": 105,
+      "y": 280,
+      "w": 165,
+      "h": 34,
+      "options": [
+        "😆",
+        "🙂",
+        "😐",
+        "🙁",
+        "😠"
+      ]
+    },
+    {
+      "id": "goals",
+      "type": "checklist",
+      "x": 322,
+      "y": 330,
+      "w": 255,
+      "h": 205,
+      "rows": 6,
+      "items": [
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "type": "picker",
+      "x": 625,
+      "y": 285,
+      "w": 210,
+      "h": 70,
+      "options": [
+        "🌧️",
+        "☀️",
+        "⛅",
+        "❄️",
+        "⛈️"
+      ]
+    },
+    {
+      "id": "meals",
+      "type": "text",
+      "x": 92,
+      "y": 385,
+      "w": 195,
+      "h": 380,
+      "placeholder": "Breakfast / Lunch / Dinner / Snack",
+      "font": "Poppins",
+      "size": 14,
+      "color": "#222222",
+      "bullets": true
+    },
+    {
+      "id": "water",
+      "type": "counter",
+      "x": 110,
+      "y": 825,
+      "w": 145,
+      "h": 160,
+      "max": 8,
+      "value": 0,
+      "label": "glasses"
+    },
+    {
+      "id": "exercise",
+      "type": "text",
+      "x": 95,
+      "y": 1055,
+      "w": 185,
+      "h": 75,
+      "placeholder": "Steps / Duration",
+      "font": "Poppins",
+      "size": 14,
+      "color": "#222222"
+    },
+    {
+      "id": "effort",
+      "type": "rating",
+      "x": 112,
+      "y": 1195,
+      "w": 140,
+      "h": 36,
+      "max": 5,
+      "value": 0
+    },
+    {
+      "id": "motivation",
+      "type": "text",
+      "x": 325,
+      "y": 655,
+      "w": 255,
+      "h": 150,
+      "placeholder": "Motivation",
+      "font": "Poppins",
+      "size": 14,
+      "color": "#222222",
+      "numbered": true
+    },
+    {
+      "id": "proud",
+      "type": "checklist",
+      "x": 630,
+      "y": 425,
+      "w": 205,
+      "h": 150,
+      "rows": 5,
+      "items": [
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        }
+      ],
+      "marker": "circle"
+    },
+    {
+      "id": "evaluation",
+      "type": "text",
+      "x": 630,
+      "y": 650,
+      "w": 200,
+      "h": 150,
+      "placeholder": "Evaluation",
+      "font": "Poppins",
+      "size": 14,
+      "color": "#222222",
+      "numbered": true
+    },
+    {
+      "id": "appointments",
+      "type": "table",
+      "x": 322,
+      "y": 905,
+      "w": 262,
+      "h": 105,
+      "cols": [
+        "Time",
+        "Loc",
+        "Event"
+      ],
+      "rows": 3
+    },
+    {
+      "id": "tomorrow",
+      "type": "checklist",
+      "x": 632,
+      "y": 868,
+      "w": 200,
+      "h": 145,
+      "rows": 5,
+      "items": [
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        }
+      ],
+      "marker": "circle"
+    },
+    {
+      "id": "notes",
+      "type": "text",
+      "x": 330,
+      "y": 1100,
+      "w": 495,
+      "h": 100,
+      "placeholder": "Notes",
+      "font": "Poppins",
+      "size": 14,
+      "color": "#222222",
+      "lined": true
+    }
+  ]
+}

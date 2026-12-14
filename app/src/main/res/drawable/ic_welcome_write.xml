@@ -1,0 +1,44 @@
+<!-- Welcome illustration 2: planner page with a pen writing on printed lines. -->
+<!-- Uses only the brand palette (#5B7B5A, #C9A66B, #3F5A3E, #FFFFFF) inside the 66x66 safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Planner page card inside the central safe zone (21..87) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#3F5A3E"
+        android:strokeWidth="2"
+        android:pathData="M28,24 L72,24 C74.2,24 76,25.8 76,28 L76,80 C76,82.2 74.2,84 72,84 L28,84 C25.8,84 24,82.2 24,80 L24,28 C24,25.8 25.8,24 28,24 Z" />
+
+    <!-- Gold header accent band -->
+    <path
+        android:fillColor="#C9A66B"
+        android:pathData="M25,28 C25,26.3 26.3,25 28,25 L72,25 C73.7,25 75,26.3 75,28 L75,34 L25,34 Z" />
+
+    <!-- Printed horizontal writing lines -->
+    <path
+        android:strokeColor="#5B7B5A"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M32,44 L64,44 M32,54 L60,54 M32,64 L54,64 M32,74 L50,74" />
+
+    <!-- Pen body angled across the right side of the page -->
+    <path
+        android:fillColor="#5B7B5A"
+        android:strokeColor="#3F5A3E"
+        android:strokeWidth="1.5"
+        android:pathData="M56,68 L79,45 L84,50 L61,73 L54,75 Z" />
+
+    <!-- Gold pen ferrule/collar -->
+    <path
+        android:fillColor="#C9A66B"
+        android:pathData="M75,49 L79,45 L84,50 L80,54 Z" />
+
+    <!-- Pen tip -->
+    <path
+        android:fillColor="#3F5A3E"
+        android:pathData="M56,68 L61,73 L54,75 Z" />
+</vector>

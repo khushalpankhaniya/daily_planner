@@ -1,0 +1,195 @@
+{
+  "id": "tpl_daily_01",
+  "name": "Daily Planner",
+  "category": "daily",
+  "description": "Hourly schedule with notes and to-do",
+  "version": 4,
+  "canvas": {
+    "width": 924,
+    "height": 1308,
+    "background_type": "image",
+    "background": "https://wjgnhlwvlzhsdquvomga.supabase.co/storage/v1/object/public/templates/daily_01/bg.webp",
+    "thumbnail": "https://wjgnhlwvlzhsdquvomga.supabase.co/storage/v1/object/public/templates/daily_01/thumb.webp"
+  },
+  "elements": [
+    {
+      "id": "today",
+      "type": "date",
+      "x": 722,
+      "y": 112,
+      "w": 112,
+      "h": 34,
+      "format": "dd/MM/yyyy",
+      "default": "today",
+      "font": "Poppins",
+      "size": 13,
+      "color": "#222222"
+    },
+    {
+      "id": "schedule",
+      "type": "schedule",
+      "x": 225,
+      "y": 191,
+      "w": 610,
+      "h": 747,
+      "slots": [
+        {
+          "time": "6 AM",
+          "text": "",
+          "y_offset": 0.0,
+          "h": 43.9
+        },
+        {
+          "time": "7 AM",
+          "text": "",
+          "y_offset": 43.9,
+          "h": 43.9
+        },
+        {
+          "time": "8 AM",
+          "text": "",
+          "y_offset": 87.9,
+          "h": 43.9
+        },
+        {
+          "time": "9 AM",
+          "text": "",
+          "y_offset": 131.8,
+          "h": 43.9
+        },
+        {
+          "time": "10 AM",
+          "text": "",
+          "y_offset": 175.8,
+          "h": 43.9
+        },
+        {
+          "time": "11 AM",
+          "text": "",
+          "y_offset": 219.7,
+          "h": 43.9
+        },
+        {
+          "time": "12 PM",
+          "text": "",
+          "y_offset": 263.6,
+          "h": 43.9
+        },
+        {
+          "time": "1 PM",
+          "text": "",
+          "y_offset": 307.6,
+          "h": 43.9
+        },
+        {
+          "time": "2 PM",
+          "text": "",
+          "y_offset": 351.5,
+          "h": 43.9
+        },
+        {
+          "time": "3 PM",
+          "text": "",
+          "y_offset": 395.5,
+          "h": 43.9
+        },
+        {
+          "time": "4 PM",
+          "text": "",
+          "y_offset": 439.4,
+          "h": 43.9
+        },
+        {
+          "time": "5 PM",
+          "text": "",
+          "y_offset": 483.4,
+          "h": 43.9
+        },
+        {
+          "time": "6 PM",
+          "text": "",
+          "y_offset": 527.3,
+          "h": 43.9
+        },
+        {
+          "time": "7 PM",
+          "text": "",
+          "y_offset": 571.2,
+          "h": 43.9
+        },
+        {
+          "time": "8 PM",
+          "text": "",
+          "y_offset": 615.2,
+          "h": 43.9
+        },
+        {
+          "time": "9 PM",
+          "text": "",
+          "y_offset": 659.1,
+          "h": 43.9
+        },
+        {
+          "time": "10 PM",
+          "text": "",
+          "y_offset": 703.1,
+          "h": 43.9
+        }
+      ]
+    },
+    {
+      "id": "notes",
+      "type": "checklist",
+      "x": 92,
+      "y": 1018,
+      "w": 350,
+      "h": 178,
+      "rows": 4,
+      "items": [
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "todo",
+      "type": "checklist",
+      "x": 480,
+      "y": 1018,
+      "w": 350,
+      "h": 178,
+      "rows": 4,
+      "items": [
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        }
+      ]
+    }
+  ]
+}

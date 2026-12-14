@@ -1,0 +1,175 @@
+{
+  "id": "tpl_vision_01",
+  "name": "Vision Board",
+  "category": "vision",
+  "description": "Vision circle, affirmation, weekly habits and priorities",
+  "version": 4,
+  "canvas": {
+    "width": 924,
+    "height": 1308,
+    "background_type": "image",
+    "background": "https://wjgnhlwvlzhsdquvomga.supabase.co/storage/v1/object/public/templates/vision_01/bg.webp",
+    "thumbnail": "https://wjgnhlwvlzhsdquvomga.supabase.co/storage/v1/object/public/templates/vision_01/thumb.webp"
+  },
+  "elements": [
+    {
+      "id": "date",
+      "type": "date",
+      "x": 668,
+      "y": 208,
+      "w": 205,
+      "h": 40,
+      "format": "dd/MM/yyyy",
+      "default": "today",
+      "font": "Poppins",
+      "size": 13,
+      "color": "#222222"
+    },
+    {
+      "id": "affirmation",
+      "type": "text",
+      "x": 600,
+      "y": 325,
+      "w": 265,
+      "h": 160,
+      "placeholder": "Write your affirmation",
+      "font": "Poppins",
+      "size": 14,
+      "color": "#222222"
+    },
+    {
+      "id": "quote",
+      "type": "text",
+      "x": 600,
+      "y": 568,
+      "w": 265,
+      "h": 160,
+      "placeholder": "Quote of the day",
+      "font": "Poppins",
+      "size": 14,
+      "color": "#222222"
+    },
+    {
+      "id": "vision_circle",
+      "type": "area",
+      "shape": "circle",
+      "x": 45,
+      "y": 226,
+      "w": 490,
+      "h": 490,
+      "accepts": [
+        "image",
+        "text",
+        "sticker"
+      ],
+      "placeholder": "Tap to add photos, words and stickers"
+    },
+    {
+      "id": "habits",
+      "type": "habit",
+      "x": 22,
+      "y": 845,
+      "w": 882,
+      "h": 250,
+      "rows": 4,
+      "cols": 7,
+      "label_w": 389,
+      "col_labels": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "habits": [
+        {
+          "name": "",
+          "checks": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "name": "",
+          "checks": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "name": "",
+          "checks": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "name": "",
+          "checks": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priorities",
+      "type": "checklist",
+      "x": 48,
+      "y": 1170,
+      "w": 375,
+      "h": 100,
+      "rows": 3,
+      "items": [
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        },
+        {
+          "text": "",
+          "done": false
+        }
+      ],
+      "marker": "circle"
+    },
+    {
+      "id": "efforts",
+      "type": "text",
+      "x": 545,
+      "y": 1170,
+      "w": 335,
+      "h": 100,
+      "placeholder": "Your efforts",
+      "font": "Poppins",
+      "size": 14,
+      "color": "#222222",
+      "numbered": true
+    }
+  ]
+}
